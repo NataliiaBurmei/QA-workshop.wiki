@@ -1,4 +1,11 @@
 ### What is SBT?
+sbt is an open source build tool for Scala and Java projects, similar to Java's Maven or Ant.
+
+##### Its main features are:
+* native support for compiling Scala code and integrating with many Scala test frameworks
+* continuous compilation, testing, and deployment
+* integration with the Scala interpreter for rapid iteration and debugging
+* support for mixed Java/Scala projects
 
 
 ### Create SBT project
