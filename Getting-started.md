@@ -19,3 +19,5 @@ If you are **Windows** user
 ### Setting up IDEA
 We will be working with IntelliJ IDE to put your code together and run test as well.
 You can [download IntellJ IDEA Community edition here](https://www.jetbrains.com/idea/download/#)
+
+### Setting up SBT
