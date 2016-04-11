@@ -24,7 +24,7 @@ This is a plain Scala file in the root of the project, called built.sbt. Here th
 In the build.sbt file, include your `scalatest` dependency. This will download the `scalatest` library and place it on the test classpath automatically
 
 ```scala
-name := "testingscala"
+name := "projectname"
 version := "1.0"
 scalaVersion := "2.11.7"
 libraryDependencies += "org.scalatest" % "scalatest_2.11" % "2.2.4" % "test"
