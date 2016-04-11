@@ -6,3 +6,4 @@
 * Project SDK: _[your java version]_
 * SBT version: _[your sbt version]_
 * Scala version: _[your scala version]_
+* click Finish
