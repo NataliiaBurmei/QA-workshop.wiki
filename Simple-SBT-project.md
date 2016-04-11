@@ -31,3 +31,12 @@ libraryDependencies += "org.scalatest" % "scalatest_2.11" % "2.2.4" % "test"
 ```
 
 Now run sbt and reload the project to download all dependancies specified in set file.
+
+### Basic SBT commands to help you
+
+* clean - removes target folder containing all compiled and filtered configuration files
+* test:compile - compiles test classes
+* test - runs all tests
+* test-only - runs a list of specified tests
+* reload - compiles build file with the latest settings
+* update - downloads any dependencies required for the project
