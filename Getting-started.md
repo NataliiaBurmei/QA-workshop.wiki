@@ -22,8 +22,10 @@ You can [download IntellJ IDEA Community edition here](https://www.jetbrains.com
 
 ### Setting up SBT
 [Download SBT here](http://www.scala-sbt.org/)
+
 **Mac users**
 use Homebrew to install it
 `$ brew install sbt`
-*Windows users* follow link below:
+
+**Windows users** follow link below:
 [Installing sbt on Windows](http://www.scala-sbt.org/0.13/docs/Installing-sbt-on-Windows.html)
