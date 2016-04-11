@@ -1,7 +1,7 @@
 Once you created SBT project, you should see src tree as follows:
 **tree goes here**
 
-#### Let's create a simple tests which verify that artist is added into album.
+#### Step 1. Let's create a simple tests which verify that artist is added into album
 `src/test/scala/com/qaworkshop/qatest/AlbumTest.scala`
 
 ```scala
@@ -22,10 +22,10 @@ class AlbumTest extends FunSpec with ShouldMatchers  {
 This is a small example of FunSpec is a trait (interface in Java). FunSpec allows to think about our tests as BDD tests
 Why test failed? We do not have either Album nor Artist classes yet.
 
-#### The second step is to create Album.scala class under
+#### Step 2. Create Album.scala class under
 `/src/main/scala/com/qaworkshop/qatest/Album.scala`
 
-#### The third step is to create Artist.scala class under
+#### Step 3. Create Artist.scala class under
 `/src/main/scala/com/qaworkshop/qatest/Artist.scala`
 
 Our results now shows ‘an album can add an Artist to the album'
