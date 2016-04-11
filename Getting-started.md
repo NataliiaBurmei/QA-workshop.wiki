@@ -1,5 +1,6 @@
 ### Before you start workshop
 To have a great time on QA workshop, you might need to do a little bit of homework. We believe it will help to jump into coding much faster. Even if you can't make all things running on your machine, do not worry, bring it to us and we will fix it.
+
 ### Setting up Java 8
 You will need Java 8 - jdk 1.8 to be installed to be able to run Scalatest. Why do we need Java. Scala runs on the JVM. Java and Scala classes can be freely mixed. They can even mutually refer to each other. The Scala compiler contains a subset of a Java compiler to make sense of such recursive dependencies.
 [Download Java 8 here](https://java.com/en/download/). Install Java 8 afterwards.
