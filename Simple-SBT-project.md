@@ -1,3 +1,6 @@
+### What is SBT?
+
+
 ### Create SBT project
 * open IntelliJ and navigate to File -> New -> Project
 * on New Project window select Scala -> SBT, click Next
