@@ -17,5 +17,5 @@ If you are **Mac OS X 10.5 or later** user
 If you are **Windows** user
 
 ### Setting up IDEA
-We will be working with IntelliJ IDE to put your code together and run test as well
+We will be working with IntelliJ IDE to put your code together and run test as well.
 [You can download IntellJ IDEA Community edition here](https://www.jetbrains.com/idea/download/#)
