@@ -1,1 +1,0 @@
-QA workshop is cool
