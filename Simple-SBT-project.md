@@ -17,3 +17,14 @@ sbt is an open source build tool for Scala and Java projects, similar to Java's 
 * SBT version: _[your sbt version]_
 * Scala version: _[your scala version]_
 * click Finish
+
+### Add build.sbt file
+This is a plain Scala file in the root of the project, called built.sbt. Here the developers specify the basic attributes such as project name and versions - scala version, dependencies required.
+
+In the build.sbt file, include your `scalatest` dependency. This will download the `scalatest` library and place it on the test classpath automatically
+
+```scala
+name := "testingscala"
+version := "1.0"
+scalaVersion := "2.11.7"
+libraryDependencies += "org.scalatest" % "scalatest_2.11" % "2.2.4" % "test"
