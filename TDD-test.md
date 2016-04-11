@@ -2,7 +2,7 @@ Once you created SBT project, you should see src tree as follows:
 **tree goes here**
 
 #### Let's create a simple tests which verify that artist is added into album.
-_src/test/scala/com/qaworkshop/qatest/AlbumTest.scala _
+`src/test/scala/com/qaworkshop/qatest/AlbumTest.scala`
 
 ```scala
 package com.qaworkshop.qatest
