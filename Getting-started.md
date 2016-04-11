@@ -21,3 +21,4 @@ We will be working with IntelliJ IDE to put your code together and run test as w
 You can [download IntellJ IDEA Community edition here](https://www.jetbrains.com/idea/download/#)
 
 ### Setting up SBT
+[Download SBT here](http://www.scala-sbt.org/)
