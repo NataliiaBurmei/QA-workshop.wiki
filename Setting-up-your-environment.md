@@ -13,3 +13,5 @@ Set `scala` and `scalac` into your path
 If you are **Mac OS X 10.5 or later** user
 
 If you are **Windows** user
+
+### Setting up IntelliJ
