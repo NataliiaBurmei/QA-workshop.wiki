@@ -12,3 +12,10 @@
 | `clear()` | clears the input box |driver.findElement(By.id("")).clear() |
 |`maximize()`  | maximises the window |driver.driver.manage().window().maximize()|
 |`getTitle()`  | retrieves the title of the page |driver.getTitle()|
+
+##### Test 1 - verify page title is correct
+Expected page title is: "Holiday Rentals, Homes, Apartments & Accommodation - Airbnb"
+
+##### Test 2 - Verify search query returns results
+
+##### Test 3 - Log in successfully
