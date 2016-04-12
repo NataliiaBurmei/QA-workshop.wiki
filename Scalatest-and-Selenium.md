@@ -2,33 +2,13 @@
 
 #### Selenium methods
 
-`get()` - open browser
-
-```selenium
-driver.get("url”)
-```
-`close()` - close browser
-```selenium
-driver.close()
-```
-`findElement` - find element 
-```selenium
-driver.findElement(By.Id(“ “))
-```
-`sendKeys()` - enter the value
-`click()` - click the button on page
-```selenium
-driver.findElement(By.id(" ")).click()
-```
-`clear()` - clears the input box
-```selenium
-driver.findElement(By.id("")).clear()
-```
-`maximize()` - maximises the window
-```selenium
-driver.driver.manage().window().maximize()
-```
-`getTitle()` - retrieves the title of the page
-```selenium
-driver.getTitle()
-```
+| method        | used for      | example|
+| ------------- |:-------------:| -----:|
+|`get()`       | opens browser | driver.get("url”)|
+| `close()`    | closes browser      |driver.close() |
+| `findElement`| finds element      |driver.findElement(By.Id(“ “)) |
+|`sendKeys()`  | enter the value | sendKeys("”)|
+| `click()`      | click the button on page      |driver.findElement(By.id(" ")).click() |
+| `clear()` | clears the input box      |driver.findElement(By.id("")).clear() |
+|`maximize()`       | maximises the window |driver.driver.manage().window().maximize()|
+|`getTitle()`       | retrieves the title of the page |driver.getTitle()|
