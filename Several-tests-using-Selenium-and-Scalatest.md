@@ -20,23 +20,40 @@ Headless in computing means a System without having a graphical user interface. 
 ##### Test 1 - verify page title is correct
 Expected page title is: "Holiday Rentals, Homes, Apartments & Accommodation - Airbnb"
 ```scala
-class getTitle extends FlatSpec {
+package com.airbnb.search
 
-  val driver = new HtmlUnitDriver
+import org.openqa.selenium.WebDriver
+import org.openqa.selenium.htmlunit.HtmlUnitDriver
+import org.scalatest.selenium.WebBrowser
+import org.scalatest.{Matchers, FlatSpec}
 
-  driver.get("http://www.airbnb.co.uk")
-  "Airbnb" should "have the proper title" in {
-    assert(driver.getTitle() === "Holiday Rentals, Homes, Apartments & Accommodation - Airbnb")
-  }
+class getTitleSpec extends FlatSpec with Matchers with WebBrowser{
+  implicit val webDriver: WebDriver = new HtmlUnitDriver
+  go to "http://www.airbnb.co.uk"
+  pageTitle should be ("Holiday Rentals, Homes, Apartments & Accommodation - Airbnb")
+
+  println(pageTitle)
 }
-```
-```scala
- //you can print out your results as follows
-    System.out.println(driver.getTitle() === "Holiday Rentals, Homes, Apartments & Accommodation - Airbnb")
 ```
 #### PhantomJS headless browser
 
 ##### Test 2 - Verify search query returns results
+Let's extend the previous test
+```scala
+package com.airbnb.search
 
+import org.openqa.selenium.WebDriver
+import org.openqa.selenium.chrome.ChromeDriver
+import org.scalatest.selenium.WebBrowser
+import org.scalatest.{Matchers, FlatSpec}
 
+class searchSpec extends FlatSpec with Matchers with WebBrowser {
+
+    implicit val webDriver: WebDriver = new ChromeDriver()
+    go to "http://www.airbnb.co.uk"
+    textField("location").value = "London"
+    submit()
+    close()
+}
+```
 ##### Test 3 - Log in successfully
