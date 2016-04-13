@@ -19,7 +19,7 @@ Headless in computing means a System without having a graphical user interface. 
 
 ##### Test 1 - verify page title is correct
 Expected page title is: "Holiday Rentals, Homes, Apartments & Accommodation - Airbnb"
-```java
+```scala
 class getTitle extends FlatSpec {
 
   val driver = new HtmlUnitDriver
@@ -30,7 +30,7 @@ class getTitle extends FlatSpec {
   }
 }
 ```
-```java
+```scala
  //you can print out your results as follows
     System.out.println(driver.getTitle() === "Holiday Rentals, Homes, Apartments & Accommodation - Airbnb")
 ```
