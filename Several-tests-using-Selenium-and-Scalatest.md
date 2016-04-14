@@ -52,8 +52,11 @@ class searchSpec extends FlatSpec with Matchers with WebBrowser {
     implicit val webDriver: WebDriver = new ChromeDriver()
     go to "http://www.airbnb.co.uk"
     textField("location").value = "London"
-    submit()
+    click on id("submit_location")
+    val searchResults = find(cssSelector("div.listings-container")).get
+    searchResults.isDisplayed shouldEqual true
     close()
 }
 ```
 ##### Test 3 - Log in successfully
+
