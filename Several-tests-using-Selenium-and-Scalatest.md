@@ -58,5 +58,6 @@ class searchSpec extends FlatSpec with Matchers with WebBrowser {
     close()
 }
 ```
-##### Test 3 - Log in successfully
+##### Test 3 - Look for entire flat on SRP. Verify that listing is for 'entire flat' attribute
 
+##### Test 4 - Log in
