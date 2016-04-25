@@ -60,4 +60,6 @@ class searchSpec extends FlatSpec with Matchers with WebBrowser {
 ```
 ##### Test 3 - Look for entire flat on SRP. Verify that listing is for 'entire flat' attribute
 
-##### Test 4 - Log in
+##### Test 4 - Add bedroom and bathrooms into search criteria. Use filters.
+
+##### Test 5 - Go on VIP and verify that property is having same title, price and 
