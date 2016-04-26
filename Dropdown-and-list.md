@@ -17,11 +17,13 @@ Given the following single-selection dropdown list:
 You could select Option 2 in either of two ways:
 
 `singleSel("select1").value = "option2"`
+
 `singleSel("select1").selection = Some("option2")`
 
 You can read the currently selected value of a single-selection list in the same manner as radio buttons:
 
 `singleSel("select1").value should be ("option2")`
+
 `singleSel("select1").selection should be (Some("option2"))`
 ### Checkbox
 A checkbox in one of two states: selected or cleared. Here's how you select a checkbox:
@@ -41,6 +43,7 @@ Radio buttons work together in groups. For example, you could have a group of ra
 You can select an option in either of two ways:
 
 `radioButtonGroup("group1").value = "Option 2"`
+
 `radioButtonGroup("group1").selection = Some("Option 2")`
 
 Likewise, you can read the currently selected value of a group of radio buttons in two ways:
