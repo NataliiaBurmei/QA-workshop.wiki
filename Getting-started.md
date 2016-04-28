@@ -20,7 +20,8 @@ If you are **Windows** user
 ### Setting up IDEA
 We will be working with IntelliJ IDE to put your code together and run test as well.
 You can [download IntellJ IDEA Community edition here](https://www.jetbrains.com/idea/download/#)
-You can [donwload Eclipse IDEA for Java developers here](http://www.eclipse.org/downloads/)
+
+You can [download Eclipse IDEA for Java developers here](http://www.eclipse.org/downloads/)
 
 ### Setting up SBT
 [Download SBT here](http://www.scala-sbt.org/)
