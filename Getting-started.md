@@ -8,7 +8,7 @@ You will need Java 8 - jdk 1.8 to be installed to be able to run Scalatest. Why 
 If you are **Mac OS X 10.5 or later** user
 Set JAVA_HOME in yout environments variable. If you are on **Mac OS X 10.5 or later** to set the `$JAVA_HOME variable to /usr/libexec/java_home`, just export `$JAVA_HOME` in file `~/. bash_profile` or `~/.profile`
 
-If you are **Windows** user
+If you are **Windows** user please follow this advice - [Setting the JAVA_HOME variable in Windows](https://confluence.atlassian.com/doc/setting-the-java_home-variable-in-windows-8895.html)
 
 ### Setting up Scala
 [You can download Scala 2.11.8 here](http://www.scala-lang.org/download/)
@@ -20,6 +20,7 @@ If you are **Windows** user
 ### Setting up IDEA
 We will be working with IntelliJ IDE to put your code together and run test as well.
 You can [download IntellJ IDEA Community edition here](https://www.jetbrains.com/idea/download/#)
+You can [donwload Eclipse IDEA for Java developers here](http://www.eclipse.org/downloads/)
 
 ### Setting up SBT
 [Download SBT here](http://www.scala-sbt.org/)
