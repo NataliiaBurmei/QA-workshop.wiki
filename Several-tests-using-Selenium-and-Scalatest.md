@@ -13,34 +13,27 @@
 |`maximize()`  | maximises the window |driver.driver.manage().window().maximize()|
 |`getTitle()`  | retrieves the title of the page |driver.getTitle()|
 
-### Headless browser testing
-#### HtmlUnit headless browser
-Headless in computing means a System without having a graphical user interface. In a headless browser the interaction with the web page happens at the DOM level. That’s why it is faster
-
 ##### Test 1 - verify page title is correct
-Expected page title is: "Holiday Rentals, Homes, Apartments & Accommodation - Airbnb"
+Expected page title: "Gumtree | Free classified ads from the #1 classifieds site in the UK"
 ```scala
-package com.airbnb.search
+package com.gumtree.search
 
 import org.openqa.selenium.WebDriver
-import org.openqa.selenium.htmlunit.HtmlUnitDriver
+import org.openqa.selenium.chrome.ChromeDriver
 import org.scalatest.selenium.WebBrowser
 import org.scalatest.{Matchers, FlatSpec}
 
 class getTitleSpec extends FlatSpec with Matchers with WebBrowser{
-  implicit val webDriver: WebDriver = new HtmlUnitDriver
-  go to "http://www.airbnb.co.uk"
-  pageTitle should be ("Holiday Rentals, Homes, Apartments & Accommodation - Airbnb")
+  implicit val webDriver: WebDriver = new ChromeDriver()
+  go to "http://www.gumtree.com"
+  pageTitle should be ("Gumtree | Free classified ads from the #1 classifieds site in the UK")
 
-  println(pageTitle)
 }
 ```
-#### PhantomJS headless browser
-
-##### Test 2 - Verify search query returns results
+##### Test 2 - Verify search query returns expected results - sofa adverts
 Let's extend the previous test
 ```scala
-package com.airbnb.search
+package com.gumtree.search
 
 import org.openqa.selenium.WebDriver
 import org.openqa.selenium.chrome.ChromeDriver
@@ -50,18 +43,34 @@ import org.scalatest.{Matchers, FlatSpec}
 class searchSpec extends FlatSpec with Matchers with WebBrowser {
 
     implicit val webDriver: WebDriver = new ChromeDriver()
-    go to "http://www.airbnb.co.uk"
-    textField("location").value = "London"
-    click on id("submit_location")
-    val searchResults = find(cssSelector("div.listings-container")).get
-    searchResults.isDisplayed shouldEqual true
+
+    go to "http://www.gumtree.com"
+
+    searchField("header-search-q").value = "sofa"
+    click on name("search-gumtree")
+    val resultTitle = find(cssSelector("h1")).get.text
+    println(resultTitle)
+    resultTitle should include ("ads for sofa")
+
     close()
+
 }
 ```
-##### Test 3 - Look for entire flat on SRP. Verify that listing is for 'entire flat' attribute
+##### Test 3 - Log in.
+Let's try to login into application and see how to code this test
 
-##### Test 4 - Add bedroom and bathrooms into search criteria. Use filters.
+##### Test 4 - Look for entire flat on SRP. Verify that listing is for 'entire flat' attribute
 
-##### Test 5 - Go on VIP and verify that property is having same title, price and 
+##### Test 5 - Add bedroom and bathrooms into search criteria. Use filters.
 
-##### Test 6 - Log in.
+##### Test 6 - Go on VIP and verify that property is having same title, price and 
+
+### Headless browser testing
+#### HtmlUnit headless browser
+Headless in computing means a System without having a graphical user interface. In a headless browser the interaction with the web page happens at the DOM level. That’s why it is faster
+
+Just replace ChromeDriver with HtmlDriver as shown below:
+
+`implicit val webDriver: WebDriver = new HtmlUnitDriver`
+
+#### PhantomJS headless browser
