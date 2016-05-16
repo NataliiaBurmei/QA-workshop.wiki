@@ -1,9 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-Table of Contents
-=================
-
 ### Simple SBT project
 
 ### Dropdown and list
@@ -17,5 +11,3 @@ Table of Contents
 ### Git and GitHub
 
 ### TDD tests - a bonus
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
