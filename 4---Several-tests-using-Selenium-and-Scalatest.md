@@ -57,13 +57,12 @@ class searchSpec extends FlatSpec with Matchers with WebBrowser {
 }
 ```
 ##### Test 3 - Log in.
-Let's try to login into application and see how to code this test
 
-##### Test 4 - Look for entire flat on SRP. Verify that listing is for 'entire flat' attribute
 
-##### Test 5 - Add bedroom and bathrooms into search criteria. Use filters.
+##### Test 4 - 
 
-##### Test 6 - Go on VIP and verify that property is having same title, price and 
+##### Test 5 - 
+##### Test 6 -  
 
 ### Headless browser testing
 #### HtmlUnit headless browser
