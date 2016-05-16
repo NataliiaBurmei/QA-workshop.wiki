@@ -1,13 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [Step 1. Let's create a simple tests which verify that artist is added into album](#step-1-lets-create-a-simple-tests-which-verify-that-artist-is-added-into-album)
-- [Step 2. Create Album.scala class under](#step-2-create-albumscala-class-under)
-- [Step 3. Create Artist.scala class under](#step-3-create-artistscala-class-under)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 Once you created SBT project, you should see src tree as follows:
 **tree goes here**
 
