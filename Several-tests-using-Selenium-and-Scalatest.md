@@ -1,3 +1,20 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+  - [Selenium methods](#selenium-methods)
+    - [Test 1 - verify page title is correct](#test-1---verify-page-title-is-correct)
+    - [Test 2 - Verify search query returns expected results - sofa adverts](#test-2---verify-search-query-returns-expected-results---sofa-adverts)
+    - [Test 3 - Log in.](#test-3---log-in)
+    - [Test 4 - Look for entire flat on SRP. Verify that listing is for 'entire flat' attribute](#test-4---look-for-entire-flat-on-srp-verify-that-listing-is-for-entire-flat-attribute)
+    - [Test 5 - Add bedroom and bathrooms into search criteria. Use filters.](#test-5---add-bedroom-and-bathrooms-into-search-criteria-use-filters)
+    - [Test 6 - Go on VIP and verify that property is having same title, price and](#test-6---go-on-vip-and-verify-that-property-is-having-same-title-price-and)
+- [Headless browser testing](#headless-browser-testing)
+  - [HtmlUnit headless browser](#htmlunit-headless-browser)
+  - [PhantomJS headless browser](#phantomjs-headless-browser)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 [ScalaTest](http://www.scalatest.org/) is well integrated with [Selenium](http://www.seleniumhq.org/) by providing a complete DSL.
 
 #### Selenium methods

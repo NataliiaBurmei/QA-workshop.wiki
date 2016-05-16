@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Before you start workshop](#before-you-start-workshop)
+- [Setting up Java 8](#setting-up-java-8)
+- [Setting up Scala](#setting-up-scala)
+- [Setting up IDEA](#setting-up-idea)
+- [Setting up SBT](#setting-up-sbt)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### Before you start workshop
 To have a great time on QA workshop, you might need to do a little bit of homework. We believe it will help to jump into coding much faster. Even if you can't make all things running on your machine, do not worry, bring it to us and we will fix it.
 
