@@ -4,20 +4,18 @@
 Table of Contents
 =================
 
-* [Getting started] (#https://github.com/NataliiaBurmei/QA-workshop/wiki/Getting-started)
+### Simple SBT project
 
-* Simple SBT project
+### Dropdown and list
 
-* Dropdown and list
+### Several tests using Selenium and Scalatest
 
-* Several tests using Selenium and Scalatest
+### Functional BDD style tests
 
-* Functional BDD style tests
+### Page Object pattern
 
-* Page Object pattern
+### Git and GitHub
 
-* Git and GitHub
-
-* TDD tests - a bonus
+### TDD tests - a bonus
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
