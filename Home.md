@@ -1,21 +1,23 @@
-Welcome to QA workshop!
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-Here you can find a quick start of automation with `scala` and `scalatest` using Selenium and `sbt` build tool. Bear with me and I should see more materials coming over
+Table of Contents
+=================
 
-Table of content 
+* [Getting started] (#Getting started)
 
-Getting started
+* Simple SBT project
 
-Simple SBT project
+* Dropdown and list
 
-Dropdown and list
+* Several tests using Selenium and Scalatest
 
-Several tests using Selenium and Scalatest
+* Functional BDD style tests
 
-Functional BDD style tests
+* Page Object pattern
 
-Page Object pattern
+* Git and GitHub
 
-Git and GitHub
+* TDD tests - a bonus
 
-TDD tests - a bonus
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
