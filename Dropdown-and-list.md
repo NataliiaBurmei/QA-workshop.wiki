@@ -1,14 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [Dropdown](#dropdown)
-- [List](#list)
-- [Checkbox](#checkbox)
-- [Radiobutton](#radiobutton)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 ### Dropdown
 
 In selenium automating drop downs and lists are achieved by `Select` class instead of WebElement class. `Select` class in [javadoc](https://selenium.googlecode.com/git/docs/api/java/org/openqa/selenium/support/ui/Select.html) for your reference.
