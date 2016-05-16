@@ -12,6 +12,8 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+### Getting started
+
 ### Simple SBT project
 
 ### Dropdown and list
