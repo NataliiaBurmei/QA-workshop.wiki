@@ -1,6 +1,6 @@
 ## How to push your code to remote repository
 
-Before you push your code to GitHub, please check if you have git installed on your machine. If you still do not have it, please find installation [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+Before you push your code to GitHub, please check if you have git installed on your machine. If you still do not have it, please find [Git installation here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 Open Terminal and type:
 
