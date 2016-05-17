@@ -15,16 +15,31 @@
 
 ### Getting started
 
+Provides the guides of software installation for the current framework
 ### Simple SBT project
+
+Explains how to create simple SBT project
 
 ### Dropdown and list
 
+Shows how to work with dropdown and list locators
+
 ### Several tests using Selenium and Scalatest
+
+Demonstrate the simple examples of Scalatest
 
 ### Functional BDD style tests
 
+Walk you through BDD style tests commonly used in IT industry
+
 ### Page Object pattern
+
+Show the main aspects of using page object pattern in automation frameworks
 
 ### Git and GitHub
 
+Helps you to push your code remotely and make it accessible anywhere.
+
 ### TDD tests - a bonus
+
+Provides a few TDD examples on a simple cases
