@@ -32,17 +32,17 @@ git add .
 
 ```
 **Step 5**
-Commit the files that you've staged in your local repository.
+* Commit the files that you've staged in your local repository.
 
 ```
 git commit -m "First commit"
 #Commits the tracked changes and prepares them to be pushed to a remote repository. 
 ```
 **Step 6**
-At the top of your GitHub repository's Quick Setup page, click  to copy the remote repository URL.
+* At the top of your GitHub repository's Quick Setup page, click  to copy the remote repository URL.
 
 **Step 7**
-In Terminal, [add the URL for the remote repository](https://help.github.com/articles/creating-a-new-repository/) where your local repository will be pushed.
+* In Terminal, [add the URL for the remote repository](https://help.github.com/articles/creating-a-new-repository/) where your local repository will be pushed.
 
 ```
 git remote add origin remote repository URL
@@ -55,7 +55,7 @@ git remote -v
 ```
 
 **Step 8**
-[Push the changes](https://help.github.com/articles/pushing-to-a-remote/) in your local repository to GitHub.
+* [Push the changes](https://help.github.com/articles/pushing-to-a-remote/) in your local repository to GitHub.
 
 ```
 git push origin master
