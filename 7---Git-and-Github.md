@@ -1,6 +1,6 @@
 ## How to push your code to remote repository
 
-Before you push your code to GitHub, please check if you have git installed on your machine. 
+Before you push your code to GitHub, please check if you have git installed on your machine. If you still do not have it, please find installation [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 Open Terminal and type:
 
@@ -27,41 +27,36 @@ git init
 
 ```
 git add .
+#Adds the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD YOUR-FILE'
+
 ```
-
-_Adds the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD YOUR-FILE'_
-
 **Step 5**
 Commit the files that you've staged in your local repository.
 
 ```
 git commit -m "First commit"
+#Commits the tracked changes and prepares them to be pushed to a remote repository. 
 ```
-
-_Commits the tracked changes and prepares them to be pushed to a remote repository. To remove this commit and modify the file, use 'git reset --soft HEAD~1' and commit and add the file again_
-
 **Step 6**
 At the top of your GitHub repository's Quick Setup page, click  to copy the remote repository URL.
 
 **Step 7**
-In Terminal, add the URL for the remote repository where your local repository will be pushed.
+In Terminal, [add the URL for the remote repository](https://help.github.com/articles/creating-a-new-repository/) where your local repository will be pushed.
 
 ```
 git remote add origin remote repository URL
+#Sets the new remote
 ```
-
-_Sets the new remote_
 
 ```
 git remote -v
+#Verifies the new remote URL
 ```
 
-_Verifies the new remote URL_
-
 **Step 8**
-Push the changes in your local repository to GitHub.
+[Push the changes](https://help.github.com/articles/pushing-to-a-remote/) in your local repository to GitHub.
 
 ```
 git push origin master
+#Pushes the changes in your local repository up to the remote repository you specified as the origin
 ```
-_Pushes the changes in your local repository up to the remote repository you specified as the origin_
