@@ -1,9 +1,9 @@
-How to push your code to remote repository.
+### How to push your code to remote repository.
 
 Before you push your code to GitHub, please check if you have git installed on your machine. Open Terminal and type 
 
 `git --version`
 
-if you have it already, you should see this response
-
-`git version 2.4.9 (Apple Git-60)`
+## 1 
+Create a new repository on GitHub. To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub.
+***
