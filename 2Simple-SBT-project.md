@@ -10,8 +10,10 @@ sbt is an open source build tool for Scala and Java projects, similar to Java's 
 
 ### Create SBT project
 // TODO: add screenshots to each step
-* open IntelliJ and navigate to File -> New -> Project
-* on New Project window select Scala -> SBT, click Next
+* open IntelliJ and navigate to _File -> New -> Project_
+[[images/create_new_project.png]]
+* on New Project window select _Scala -> SBT_, click _Next_
+[[images/create_sbt_project.png]]
 * Project name: _[your project name]_
 * Project location: _[project location on your machine]_
 * Project SDK: _[your java version]_
