@@ -24,26 +24,64 @@ Set JAVA_HOME in yout environments variable. If you are on **Mac OS X 10.5 or la
 If you are **Windows** user please follow this advice - [Setting the JAVA_HOME variable in Windows](https://confluence.atlassian.com/doc/setting-the-java_home-variable-in-windows-8895.html)
 
 ### Setting up Scala
+For **Mac users**:
+
+Use [Homebrew](http://brew.sh/) to run the following command in your terminal:
+
+```
+brew install scala
+```
+
+For **Windows users**:
+
 You can [download Scala 2.11.8 here](http://www.scala-lang.org/download/)
 
-Set `scala` and `scalac` into your path
-If you are **Mac OS X 10.5 or later** user
+##### Set scala into your path
 
-If you are **Windows** user
+For **Mac** users:
 
-To begin, open the Control Panel from the Start Menu ->Control Panel ->System Advanced tab ->click on the "Environment Variables" button. In the lower part of the window that appears, search for "PATH", and click on the "Edit" button that is below the list. This will only work if you have an administrator account.
+* If you used the previous command to install scala, you should be good to go.
 
-Just insert at the beginning of the "Variable value" line the full path to your Scala installation, followed by a semicolon. 
+For **Windows** user:
 
-For instance:
+* To begin, open the Control Panel from the Start Menu ->Control Panel ->System Advanced tab ->click on the "Environment Variables" button. In the lower part of the window that appears, search for "PATH", and click on the "Edit" button that is below the list. This will only work if you have an administrator account.
+
+* Just insert at the beginning of the "Variable value" line the full path to your Scala installation, followed by a semicolon. 
+
+ *For instance:*
+
+ ```
+ %HOMEDRIVE%%HOMEPATH%\scala-2.7.1.final\bin;[previous line content]
+ ```
+
+ ```
+ C:\Documents and Settings\[username]\scala-2.7.1.final\bin;[old path]
+ ```
+* Apply changes by clicking Ok in each window. 
+
+For **both Mac and Windows users** now open command prompt(windows) or Terminal(mac) to verify scala is correctly set up. Type `scala` in it. You should see:
+
+``` 
+Welcome to Scala version...
+scala>
+```
+
+Let's print first scala Hello world.
+
+Open Terminal or command prompt and type:
 
 ```
-%HOMEDRIVE%%HOMEPATH%\scala-2.7.1.final\bin;[previous line content]
+scala
 ```
 
+Then type:
+
 ```
-C:\Documents and Settings\[username]\scala-2.7.1.final\bin;[old path]
+println("Hello world")
 ```
+
+Congratulations! You printed your first Scala program Hello World. You are good to go on.
+
 ### Setting up IDEA
 We will be working with IntelliJ IDE to put your code together and run test as well.
 You can [download IntellJ IDEA Community edition here](https://www.jetbrains.com/idea/download/#)
@@ -54,7 +92,8 @@ You can [download Eclipse IDEA for Java developers here](http://www.eclipse.org/
 [Download SBT here](http://www.scala-sbt.org/)
 
 **Mac users**
-use [Homebrew](http://brew.sh/) to install it
+use [Homebrew](http://brew.sh/) to run the following command to install it:
+
 `$ brew install sbt`
 
 **Windows users** follow link below:
