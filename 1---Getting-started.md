@@ -18,17 +18,32 @@ You will need Java 8 - jdk 1.8 to be installed to be able to run Scalatest. Why 
 [Download Java 8 here](https://java.com/en/download/). Install Java 8 afterwards.
 
 If you are **Mac OS X 10.5 or later** user
+
 Set JAVA_HOME in yout environments variable. If you are on **Mac OS X 10.5 or later** to set the `$JAVA_HOME variable to /usr/libexec/java_home`, just export `$JAVA_HOME` in file `~/. bash_profile` or `~/.profile`
 
 If you are **Windows** user please follow this advice - [Setting the JAVA_HOME variable in Windows](https://confluence.atlassian.com/doc/setting-the-java_home-variable-in-windows-8895.html)
 
 ### Setting up Scala
-[You can download Scala 2.11.8 here](http://www.scala-lang.org/download/)
+You can [download Scala 2.11.8 here](http://www.scala-lang.org/download/)
+
 Set `scala` and `scalac` into your path
 If you are **Mac OS X 10.5 or later** user
 
 If you are **Windows** user
 
+To begin, open the Control Panel from the Start Menu ->Control Panel ->System Advanced tab ->click on the "Environment Variables" button. In the lower part of the window that appears, search for "PATH", and click on the "Edit" button that is below the list. This will only work if you have an administrator account.
+
+Just insert at the beginning of the "Variable value" line the full path to your Scala installation, followed by a semicolon. 
+
+For instance:
+
+```
+%HOMEDRIVE%%HOMEPATH%\scala-2.7.1.final\bin;[previous line content]
+```
+
+```
+C:\Documents and Settings\[username]\scala-2.7.1.final\bin;[old path]
+```
 ### Setting up IDEA
 We will be working with IntelliJ IDE to put your code together and run test as well.
 You can [download IntellJ IDEA Community edition here](https://www.jetbrains.com/idea/download/#)
