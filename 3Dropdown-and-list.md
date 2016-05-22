@@ -14,25 +14,64 @@ Given the following single-selection dropdown list:
  <option value="option3">Option 3</option>
 </select>
 ```
-You could select Option 2 in either of two ways:
+```singleSel("select1").value = "option2"
+singleSel("select1").selection = Some("option2")
+```
 
-`singleSel("select1").value = "option2"`
+_Real HTML example:_
+```html
+<select name="attributes[property_number_beds]" id="property_number_beds" data-validation-group-channel="flats-houses-details-group" required="required" aria-required="true" aria-invalid="false">
+            <option value="">
+                Please select...
+            </option>
+            <option value="0">
+                Studio
+            </option>
+            <option value="1">
+                1
+            </option>
+            <option value="2">
+                2
+            </option>
+            ...
+</select>
+```
+You could select `Option` in either of two ways. Let's do it:
 
-`singleSel("select1").selection = Some("option2")`
+```
+singleSel("property_number_beds").value= "Studio"
+singleSel("property_number_beds").selection = Some("Studio")
+```
 
-You can read the currently selected value of a single-selection list in the same manner as radio buttons:
+_Note:_ we found the selector by its `id` and placed as String into the brackets
 
-`singleSel("select1").value should be ("option2")`
+### Reading the value
+You can read the currently selected value of a single-selection list.
 
-`singleSel("select1").selection should be (Some("option2"))`
+```
+singleSel("select1").value should be ("option2")
+singleSel("property_number_beds").value should be ("Studio")
+singleSel("property_number_beds").selection should be (Some("Studio"))
+```
 ### Checkbox
-A checkbox in one of two states: selected or cleared. Here's how you select a checkbox:
+A checkbox in one of two states: _selected_ or _cleared_. 
 
-`checkbox("cbx1").select()`
+Here's how you select a checkbox:
 
-You can access the current state of a checkbox with isSelected:
+_HTML code example:_
+```html
+ <input type="checkbox" id="location_visible_on_map_locked" name="visibleOnMap" checked="" class="checkbox-switch" value="true">
+```
 
-`checkbox("cbx1").isSelected should be (true)`
+Let's write our checkbox selector now:
+
+`checkbox("location_visible_on_map_locked").select()`
+
+Note: we found the checkbox selector by its `id` and placed as `String` into the brackets
+
+You can access the current state of a checkbox with `isSelected`:
+
+`checkbox("location_visible_on_map_locked").isSelected should be (true)`
 ### Radiobutton
 Radio buttons work together in groups. For example, you could have a group of radio buttons, like this:
 ```html
@@ -42,12 +81,25 @@ Radio buttons work together in groups. For example, you could have a group of ra
 ```
 You can select an option in either of two ways:
 
-`radioButtonGroup("group1").value = "Option 2"`
+```
+radioButtonGroup("group1").value = "Option 2"
+radioButtonGroup("group1").selection = Some("Option 2")
+```
 
-`radioButtonGroup("group1").selection = Some("Option 2")`
+Let's have a look at real HTML example and see how we can work with radio buttons:
 
-Likewise, you can read the currently selected value of a group of radio buttons in two ways:
+```html
+<input type="radio" id="seller-type-group0" name="attributes[seller_type]" value="trade" autocomplete="false" class="radio-switch" required="required" data-validation-group-channel="seller-type-group" data-broadcaster="[{channel:form.syi.submit.instant,event:change}]" aria-invalid="false">
+    <label for="seller-type-group0">Yes</label>
+```
+Now let's work with radiobuttons based on our HTML code above:
 
-`radioButtonGroup("group1").value should be ("Option 2")`
+```
+radioButtonGroup("seller-type-group0").value = "Yes"
+```
+### Read the currently selected value of a radiobutton
 
-`radioButtonGroup("group1").selection should be (Some("Option 2"))`
+```
+radioButtonGroup("group1").value should be ("Option 2")
+radioButtonGroup("group1").selection should be (Some("Option 2"))
+```
