@@ -1,8 +1,6 @@
 ### Dropdown
 
-In selenium automating drop downs and lists are achieved by `Select` class instead of WebElement class. `Select` class in [javadoc](https://selenium.googlecode.com/git/docs/api/java/org/openqa/selenium/support/ui/Select.html) for your reference.
-
-The select class takes an WebElement in its constructor. So to work with the Select class, we need to pass WebElement as parameter while creating the object.
+In selenium automating drop downs and lists are achieved by `Select` class instead of WebElement class.
 
 ### List
 Given the following single-selection dropdown list:
@@ -59,7 +57,7 @@ singleSel("property_number_beds").selection should be (Some("Studio"))
 ### Checkbox
 A checkbox in one of two states: `selected` or `cleared`. 
 
-Here's how you select a checkbox:
+Here's how you select a checkbox
 
 _HTML code example:_
 ```html
@@ -68,13 +66,17 @@ _HTML code example:_
 
 Let's write our checkbox selector now:
 
-`checkbox("location_visible_on_map_locked").select()`
+```
+checkbox("location_visible_on_map_locked").select()
+```
 
-Note: we found the checkbox selector by its `id` and placed as `String` into the brackets
+Note we found the checkbox selector by its `id` and placed as `String` into the brackets
 
 You can access the current state of a checkbox with `isSelected`:
 
-`checkbox("location_visible_on_map_locked").isSelected should be (true)`
+```
+checkbox("location_visible_on_map_locked").isSelected should be (true)
+```
 ### Radiobutton
 Radio buttons work together in groups. For example, you could have a group of radio buttons, like this:
 ```html
