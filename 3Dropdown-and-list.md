@@ -14,11 +14,14 @@ Given the following single-selection dropdown list:
  <option value="option3">Option 3</option>
 </select>
 ```
-```singleSel("select1").value = "option2"
+
+```
+singleSel("select1").value = "option2"
 singleSel("select1").selection = Some("option2")
 ```
 
-_Real HTML example:_
+_HTML code example:_
+
 ```html
 <select name="attributes[property_number_beds]" id="property_number_beds" data-validation-group-channel="flats-houses-details-group" required="required" aria-required="true" aria-invalid="false">
             <option value="">
@@ -54,7 +57,7 @@ singleSel("property_number_beds").value should be ("Studio")
 singleSel("property_number_beds").selection should be (Some("Studio"))
 ```
 ### Checkbox
-A checkbox in one of two states: _selected_ or _cleared_. 
+A checkbox in one of two states: `selected` or `cleared`. 
 
 Here's how you select a checkbox:
 
