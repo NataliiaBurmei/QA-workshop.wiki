@@ -1,6 +1,6 @@
 [ScalaTest](http://www.scalatest.org/) is well integrated with [Selenium](http://www.seleniumhq.org/) by providing a complete DSL.
 
-#### Selenium methods
+### Selenium methods widely used in ScalaTest as well
 
 | method        | used for      | example|
 | ------------- |:-------------:| :-----|
@@ -13,8 +13,19 @@
 |`maximize()`  | maximises the window |driver.driver.manage().window().maximize()|
 |`getTitle()`  | retrieves the title of the page |driver.getTitle()|
 
-##### Test 1 - verify page title is correct
+### Main principles of writing tests
+
+Before we start, we should understand how ScalaTest writing style work and how to start with.
+##### Selecting testing style - Specifications
+   
+   ScalaTest supports many testing styles to satisfy as many testing needs as possible. As a good first step to 
+   to make your tests simple we choose FlatSpec. However, the test names must be written in a specification       style: "X should Y," "A must B," etc.
+
+### Let's see a few simple examples
+#### Test 1 - verify page title is correct
 Expected page title: "Gumtree | Free classified ads from the #1 classifieds site in the UK"
+
+//TODO: rewrite the test
 ```scala
 package com.gumtree.search
 
@@ -26,8 +37,9 @@ import org.scalatest.{Matchers, FlatSpec}
 class getTitleSpec extends FlatSpec with Matchers with WebBrowser{
   implicit val webDriver: WebDriver = new ChromeDriver()
   go to "http://www.gumtree.com"
+  "Gumtree home page" should "have correct title" in {
   pageTitle should be ("Gumtree | Free classified ads from the #1 classifieds site in the UK")
-
+ }
 }
 ```
 ##### Test 2 - Verify search query returns expected results - sofa adverts
