@@ -16,7 +16,7 @@
 ### Main principles of writing tests
 
 Before we start, we should understand how ScalaTest writing style work and how to start with.
-##### Selecting testing style - Specifications
+#### Selecting testing style - Specifications
    
    ScalaTest supports many testing styles to satisfy as many testing needs as possible. As a good first step to 
    to make your tests simple we choose FlatSpec. However, the test names must be written in a specification       style: "X should Y," "A must B," etc.
