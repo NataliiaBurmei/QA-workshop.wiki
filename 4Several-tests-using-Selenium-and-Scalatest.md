@@ -68,8 +68,8 @@ class searchSpec extends FlatSpec with Matchers with WebBrowser {
 #### HtmlUnit headless browser
 Headless in computing means a System without having a graphical user interface. In a headless browser the interaction with the web page happens at the DOM level. That’s why it is faster
 
-Just replace ChromeDriver with HtmlDriver as shown below:
+Just replace `ChromeDriver` with `HtmlDriver` as shown below:
 
-`implicit val webDriver: WebDriver = new HtmlUnitDriver`
-
-#### PhantomJS headless browser
+```
+implicit val webDriver: WebDriver = new HtmlUnitDriver
+```
