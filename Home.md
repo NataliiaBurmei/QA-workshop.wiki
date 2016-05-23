@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
 
-- [Getting started](#1-Getting-started)
+- [Getting started](https://github.com/NataliiaBurmei/QA-workshop/wiki/1-Getting-started)
 - [Simple SBT project](#simple-sbt-project)
 - [Dropdown and list](#dropdown-and-list)
 - [Several tests using Selenium and Scalatest](#several-tests-using-selenium-and-scalatest)
