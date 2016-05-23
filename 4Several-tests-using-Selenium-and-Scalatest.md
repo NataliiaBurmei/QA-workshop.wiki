@@ -98,11 +98,9 @@ class SofaSearchSpec extends FlatSpec with Matchers with WebBrowser {
 ##### Test 3 - Log in - 
 _Note:_ reCaptcha is an issue to fully automate this test.
 
-
 ##### Test 4 - Verify a buyer can mail to seller
 
-##### Test 5 - Save search if user is not logged in
-##### Test 6 -  
+##### Test 5 - Save search if user is not logged in 
 
 ### Chrome browser testing
 
