@@ -19,13 +19,38 @@ Before we start, we should understand how ScalaTest writing style work and how t
 #### Selecting testing style - Specifications
    
    ScalaTest supports many testing styles to satisfy as many testing needs as possible. As a good first step to 
-   to make your tests simple we choose FlatSpec. However, the test names must be written in a specification       style: "X should Y," "A must B," etc.
+   to make your tests simple we choose `FlatSpec`. However, the test names must be written in a specification       style: "X should Y," "A must B," etc.
+#### Working with Matchers
+Matchers is a trait that provides a domain specific language (DSL) for expressing assertions in tests using the word `should`. Just mix in Matchers, like this:
 
-### Let's see a few simple examples
-#### Test 1 - verify page title is correct
+```
+import org.scalatest._
+
+class ExampleSpec extends FlatSpec with Matchers { ...
+```
+
+For example, you can write an equality assertion in that suite like this:
+
+```
+result should equal (3)
+```
+#### WebBrowser trait
+Trait that provides a domain specific language (DSL) for writing browser-based tests using [Selenium](http://docs.seleniumhq.org/).
+### Let's create a few simple test
+First of all, we have to create `test class` where our test will be written. All test classes will be created in test folder - `/src/test/scala`
+
+Follow the steps to start with: 
+
+**//TODO:** add screenshots
+* stay on scala folder in your test folder and right-click on it
+* select _New -> Scala Class_
+* in Create New Scala Class dialog provide Name  - e.g. _PageTitleSpec_ //all tests will end with Spec
+* Leave _Kind_ as is - _Class_
+* finish class creation - click _Ok_
+
+##### Test 1 - verify page title is correct
 Expected page title: "Gumtree | Free classified ads from the #1 classifieds site in the UK"
 
-//TODO: rewrite the test
 ```scala
 package com.gumtree.search
 
@@ -34,16 +59,18 @@ import org.openqa.selenium.chrome.ChromeDriver
 import org.scalatest.selenium.WebBrowser
 import org.scalatest.{Matchers, FlatSpec}
 
-class getTitleSpec extends FlatSpec with Matchers with WebBrowser{
-  implicit val webDriver: WebDriver = new ChromeDriver()
+class PageTitleSpec extends FlatSpec with Matchers with WebBrowser{
+  implicit val webDriver: WebDriver = new FirefoxDriver()
   go to "http://www.gumtree.com"
   "Gumtree home page" should "have correct title" in {
   pageTitle should be ("Gumtree | Free classified ads from the #1 classifieds site in the UK")
+
+  close()
  }
 }
 ```
 ##### Test 2 - Verify search query returns expected results - sofa adverts
-Let's extend the previous test
+
 ```scala
 package com.gumtree.search
 
@@ -52,20 +79,20 @@ import org.openqa.selenium.chrome.ChromeDriver
 import org.scalatest.selenium.WebBrowser
 import org.scalatest.{Matchers, FlatSpec}
 
-class searchSpec extends FlatSpec with Matchers with WebBrowser {
+class SofaSearchSpec extends FlatSpec with Matchers with WebBrowser {
 
-    implicit val webDriver: WebDriver = new ChromeDriver()
+    implicit val webDriver: WebDriver = new FirefoxDriver()
 
     go to "http://www.gumtree.com"
 
     searchField("header-search-q").value = "sofa"
     click on name("search-gumtree")
     val resultTitle = find(cssSelector("h1")).get.text
-    println(resultTitle)
-    resultTitle should include ("ads for sofa")
+    "Search results" should "have sofa adverts" in {
+        resultTitle should include("ads for sofa")
 
-    close()
-
+        close()
+    }
 }
 ```
 ##### Test 3 - Log in.
@@ -75,6 +102,19 @@ class searchSpec extends FlatSpec with Matchers with WebBrowser {
 
 ##### Test 5 - 
 ##### Test 6 -  
+
+### Chrome browser testing
+
+##### Download ChromeDriver
+Testing on Chrome browser requires to have ChromeDriver to be downloaded and configured locally. Please download [ChromeDriver here](https://sites.google.com/a/chromium.org/chromedriver/downloads). Choose the right platform for you - either Windows or Mac and continue. Unzip the downloaded file. Therefore, you should get chromedriver executable file.
+
+##### Configure ChromeDriver locally in your project
+* Copy unzipped chromedriver executable file and copy in locally into /src/main/resources //TODO: add sreenshot
+* //check if projects needs reload
+* in your test above replace FirefoxDriver with ChromeDriver to run it in Chrome browser
+```
+implicit val webDriver: WebDriver = new ChromeDriver()
+```
 
 ### Headless browser testing
 #### HtmlUnit headless browser
