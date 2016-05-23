@@ -3,13 +3,13 @@
 **Table of Contents**
 
 - [Getting started](https://github.com/NataliiaBurmei/QA-workshop/wiki/1-Getting-started)
-- [Simple SBT project](https://github.com/NataliiaBurmei/QA-workshop/wiki/2-Simple-SBT-project)
-- [Dropdown and list](https://github.com/NataliiaBurmei/QA-workshop/wiki/3-Selectors)
-- [Several tests using Selenium and Scalatest](https://github.com/NataliiaBurmei/QA-workshop/wiki/4-Several-tests-using-Selenium-and-Scalatest)
-- [Functional BDD style tests](https://github.com/NataliiaBurmei/QA-workshop/wiki/5-Functional-BDD-style-tests)
-- [Page Object pattern](https://github.com/NataliiaBurmei/QA-workshop/wiki/6-Page-Object-pattern)
-- [Git and GitHub](https://github.com/NataliiaBurmei/QA-workshop/wiki/7-Git-and-Github)
-- [TDD tests - a bonus](https://github.com/NataliiaBurmei/QA-workshop/wiki/8-TDD-test---a-bonus)
+- [Simple SBT project](#simple-sbt-project)
+- [Dropdown and list](#dropdown-and-list)
+- [Several tests using Selenium and Scalatest](#several-tests-using-selenium-and-scalatest)
+- [Functional BDD style tests](#functional-bdd-style-tests)
+- [Page Object pattern](#page-object-pattern)
+- [Git and GitHub](#git-and-github)
+- [TDD tests - a bonus](#tdd-tests---a-bonus)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
