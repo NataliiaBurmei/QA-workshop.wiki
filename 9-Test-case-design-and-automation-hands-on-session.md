@@ -1,5 +1,5 @@
 ### Hands on session tutorial
-WIP
+Work In Progress
 
 The hands on session will show you new and engaging way of creating test design and putting them into code.
 
