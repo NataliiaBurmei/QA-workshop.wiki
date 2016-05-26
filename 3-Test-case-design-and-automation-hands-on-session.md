@@ -22,4 +22,6 @@ It is very collaborative and engaging part of your workshop. Stick all your thou
 #### Use case board - prototype
 
 
-#### Use case coding - execute and experiement
+#### Use case coding - execute and experiment
+
+Now is time to start coding you tests you already prototyped.
