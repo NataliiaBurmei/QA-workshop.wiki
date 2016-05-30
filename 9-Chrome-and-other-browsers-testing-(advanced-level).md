@@ -1,4 +1,4 @@
-Other browsers testing
+Chrome and other browsers testing
 ======================
 
 ### Chrome browser testing
