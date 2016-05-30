@@ -41,10 +41,13 @@ First of all, we have to create `test class` where our test will be written. All
 
 Follow the steps to start with: 
 
-**//TODO:** add screenshots
 * stay on scala folder in your test folder and right-click on it
 * select _New -> Scala Class_
+
+  [[images/create_Scala_class.png]]
 * in Create New Scala Class dialog provide Name  - e.g. _PageTitleSpec_ //all tests will end with Spec
+
+  [[images/Name_scala_class.png]]
 * Leave _Kind_ as is - _Class_
 * finish class creation - click _Ok_
 
@@ -108,8 +111,9 @@ _Note:_ reCaptcha is an issue to fully automate this test.
 Testing on Chrome browser requires to have ChromeDriver to be downloaded and configured locally. Please download [ChromeDriver here](https://sites.google.com/a/chromium.org/chromedriver/downloads). Choose the right platform for you - either Windows or Mac and continue. Unzip the downloaded file. Therefore, you should get chromedriver executable file.
 
 ##### Configure ChromeDriver locally in your project
-* Copy unzipped chromedriver executable file and copy in locally into /src/main/resources //TODO: add sreenshot
-* //check if projects needs reload
+* Copy unzipped chromedriver executable file and copy in locally into /src/main/resources 
+
+  [[images/chrome_driver.png]]
 * in your test above replace FirefoxDriver with ChromeDriver to run it in Chrome browser
 ```
 implicit val webDriver: WebDriver = new ChromeDriver()
