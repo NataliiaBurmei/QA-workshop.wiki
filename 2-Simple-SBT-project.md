@@ -64,9 +64,19 @@ Now run sbt and reload the project to download all dependancies specified in set
 
 ### Basic SBT commands to help you
 
+* Start sbt first
+
+  [[images/run_sbt.png]]
+
 * clean - removes target folder containing all compiled and filtered configuration files
+
+  [[images/run_clean.png]]
 * test:compile - compiles test classes
+
+  [[images/run_test_compile.png]]
 * test - runs all tests
 * test-only - runs a list of specified tests
 * reload - compiles build file with the latest settings
 * update - downloads any dependencies required for the project
+
+  [[images/run_update.png]]
