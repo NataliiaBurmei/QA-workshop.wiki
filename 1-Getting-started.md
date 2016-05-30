@@ -28,7 +28,9 @@ If you are **Windows** user please follow this advice - [Setting the JAVA_HOME v
 ### Setting up Scala
 For **Mac users**:
 
-Use [Homebrew](http://brew.sh/) to run the following command in your terminal:
+It is very useful to have [Homebrew](http://brew.sh/) package manager to install necessary things you still do not have. 
+
+To install Scala simply just run the following command in your terminal:
 
 ```
 brew install scala
