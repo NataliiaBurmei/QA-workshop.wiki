@@ -1,7 +1,29 @@
 ### Text fields
 
+Let' see how we can work with text fields in ScalaTest
+```html
+<input type="search" name="search_location" placeholder="Postcode or location" title="Location" id="header-search-location" autocomplete="off" data-type-ahead="channel:location" aria-autocomplete="list" aria-owns="header-search-location-type-ahead" value="">
+```
+The example below  will show you how to  populate the value into Text field
+```scala
+textField("header-search-location").value = "London"   //header-search-location is our id to pass to text field
+```
+
 ### Button
 
+Working with buttons is a very simple action. We just need to use `click` function and on button's `id`, `class name`, etc.
+
+```html
+<button type="submit" class="btn-primary btn-icon" name="search-gumtree" data-submit-ignore="">
+<span class="hide-visually">Submit search</span>
+Go
+</button>
+```
+
+Following the HTML example above, you should get
+```scala
+click on name("search-gumtree")
+```
 
 ### Dropdown
 
