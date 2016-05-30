@@ -1,4 +1,7 @@
 ### What is Page Object Pattern?
+
+_Work In Progress_
+
 In Selenium world it is the best practice to build automation and the code duplication. Simply speaking Page Object pattern represents the screens of your web app as a series of objects and encapsulates the features represented by a page.
 
 ##### Step 1. 

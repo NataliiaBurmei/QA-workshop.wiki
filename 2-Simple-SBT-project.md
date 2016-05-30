@@ -9,24 +9,44 @@ sbt is an open source build tool for Scala and Java projects, similar to Java's 
 
 
 ### Create SBT project
-// TODO: add screenshots to each step
-* open IntelliJ and navigate to File -> New -> Project
-* on New Project window select Scala -> SBT, click Next
-* Project name: _[your project name]_
-* Project location: _[project location on your machine]_
-* Project SDK: _[your java version]_
-* SBT version: _[your sbt version]_
-* Scala version: _[your scala version]_
-* click Finish
+* open IntelliJ and navigate to _File -> New -> Project_
+
+
+[[images/create_new_project.png]]
+* on New Project window select _Scala -> SBT_, click _Next_
+
+
+[[images/create_sbt_project.png]]
+* Provide the project name and directory. SDK, Scala and SBT version should be already populated in your project window 
+
+
+[[images/allocate_sbt_project.png]]
+* click _Finish_
 * In Directory Does Not Exist window click 'Ok'
+
+
+[[images/create_project_directory.png]]
 * In New Project window select 'New  Window' or 'This Window' (it's up to you)
-* give a few minutes while SBT download resources and index your project
+
+
+[[images/open_sbt_project.png]]
+* At the left bottom corner see how SBT download resources. Give a minute to finish
+
+
+[[images/sbt_downloading_depen.png]]
+* then you should see your project is being index
+
+
+[[images/sbt_indexing.png]]
 * once it finished, you should see the same project tree as shown on screenshot below
 
-### Add build.sbt file
+
+[[images/sbt_project_is_here.png]]
+
+### Add scalatest dependancies into build.sbt file
 This is a plain Scala file in the root of the project, called built.sbt. Here the developers specify the basic attributes such as project name and versions - scala version, dependencies required.
 
-When you open build.sbt file, you should see the following dependancies already in the file:
+When you open build.sbt file, you should see the following dependancies already in the file
 
 ```scala
 name := "projectname"

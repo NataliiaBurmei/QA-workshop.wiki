@@ -11,10 +11,17 @@ Today we will **use the following tools:**
 
 Let me explain each point one by one. 
 
-#### use case telling
+#### Use case telling - search and define
 * go to [Gumtree site](https://www.gumtree.com) 
 * pick up the most favourite Use Case to work with. You should share your use case with your team and make sure everyone understands which steps and events it would involve.
 
-#### brainstorming
+#### Brainstorming - generate the broadest range of possibilities
 
-It is very collaborative and engaging part of your workshop. Stick all your thoughts on the flip-charts regarding your chosen use case. 
+It is very collaborative and engaging part of your workshop. Stick all your thoughts on the flip-charts regarding your chosen use case.
+
+#### Use case board - prototype
+
+
+#### Use case coding - execute and experiment
+
+Now is time to start coding you tests you already prototyped.
