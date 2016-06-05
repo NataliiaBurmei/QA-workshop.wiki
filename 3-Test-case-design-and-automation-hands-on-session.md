@@ -11,19 +11,27 @@ Today we will **use the following tools:**
 
 Let me explain each point one by one. 
 
-#### Use case telling - search and define
+#### Use case telling
+
+**_Goal_**: to search and define your Use case
 * go to [Gumtree site](https://www.gumtree.com) 
 * pick up the most favourite Use Case to work with. You should share your use case with your team and make sure everyone understands which steps and events it would involve.
 
-#### Brainstorming - generate the broadest range of possibilities
+#### Brainstorming 
+
+_**Goal**_: to generate the broadest range of possibilities
 
 It is very collaborative and engaging part of your workshop. Stick all your thoughts on the flip-charts regarding your chosen use case.
 
-#### Use case board - prototype
+#### Use case board
+
+**_Goal_**: to prototype use case
 
 On the case board phase, you should break down your use case into a few tests to get E2E tests. Please place your tests on flipchart into the slot to prototype your current E2E test.
 
 
-#### Use case coding - execute and experiment
+#### Use case coding
+
+**_Goal_**: to code and execute
 
 You've designed your tests already and time to code them. You definitely know what is doing to be implemented and which test will go first. Let's go and have fun.
