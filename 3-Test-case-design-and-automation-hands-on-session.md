@@ -21,7 +21,9 @@ It is very collaborative and engaging part of your workshop. Stick all your thou
 
 #### Use case board - prototype
 
+On the case board phase, you should break down your use case into a few tests to get E2E tests. Please place your tests on flipchart into the slot to prototype your current E2E test.
+
 
 #### Use case coding - execute and experiment
 
-Now is time to start coding you tests you already prototyped.
+You've designed your tests already and time to code them. You definitely know what is doing to be implemented and which test will go first. Let's go and have fun.
