@@ -1,5 +1,3 @@
-Work In Progress
-
 Choice of FeatureSpec
 --------------------
 
@@ -10,31 +8,51 @@ Although not required, `FeatureSpec` is often used together with _GivenWhenThen_
 ### Acceptance BDD style test example
 
 ```scala
-package com.gumtree.createaccount
+package com.gumtree.search
 
-import org.scalatest.{GivenWhenThen, FeatureSpec}
+import org.openqa.selenium.WebDriver
+import org.openqa.selenium.firefox.FirefoxDriver
+import org.scalatest.selenium.WebBrowser
+import org.scalatest.{FeatureSpec, GivenWhenThen, Matchers, FlatSpec}
 
-class CreateAccountSpec extends FeatureSpec with GivenWhenThen {
-  info ("As a Gumtree seller")
-  info ("I want to have own account")
-  info ("So that I can post my ad")
-  info ("And sell my items")
+class SofaSearchSpec extends FeatureSpec with Matchers with WebBrowser with GivenWhenThen {
 
-  feature("Create a seller account on Gumtree site"){
-    scenario("Create an account"){
-      Given("I am on Gumtree home page")
-      When("I click Create account on Header")
-      And("fill in all required data")
-      And("confirm my details")
-      Then("I see my account is created")
+    feature("Search sofa ad") {
+        scenario("Verify I can find sofa ad") {
+            implicit val webDriver: WebDriver = new FirefoxDriver()
+
+            Given("I am on Home page on Gumtree")
+            go to "http://www.gumtree.com"
+
+            When("I look for sofa ad")
+            searchField("header-search-q").value = "sofa"
+            click on name("search-gumtree")
+
+            Then("I see sofa ads on SRP")
+            val resultTitle = find(cssSelector("h1")).get.text
+            resultTitle should include("ads for sofa")
+
+            close()
+        }
+
+        scenario("Verify I can filter urgent sofa ads") {
+            implicit val webDriver: WebDriver = new FirefoxDriver()
+
+            Given("I am on SRP page")
+            go to "https://www.gumtree.com/search?search_category=for-sale&q=sofa"
+
+            When("I filter by Urgent ads")
+            val urgentAd = find(cssSelector("label[for='urgent_filter']")).get
+            val update = find(cssSelector("button[name=\"refine\"]")).get
+            click on urgentAd
+            click on update
+
+            Then("I see only them")
+            val urgentLabel = find(cssSelector("strong.label-urgent")).get
+            urgentLabel.isDisplayed shouldEqual true
+
+            close()
+        }
     }
-    
-    scenario("Account activation"){
-      Given("I have create an account on Gumtree site")
-      When("I get acccount activation mail")
-      And("I click Account activation link")
-      Then("I see my account is activated")
-    }
-  }
 }
 ```
