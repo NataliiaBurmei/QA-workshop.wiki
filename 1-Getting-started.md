@@ -5,6 +5,7 @@
 - [Before you start workshop](#before-you-start-workshop)
 - [Setting up Java 8](#setting-up-java-8)
 - [Setting up Scala](#setting-up-scala)
+    - [Set scala into your path](#set-scala-into-your-path)
 - [Setting up IDEA](#setting-up-idea)
 - [Setting up SBT](#setting-up-sbt)
 

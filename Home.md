@@ -2,14 +2,14 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
 
-- [Getting started](https://github.com/NataliiaBurmei/QA-workshop/wiki/1-Getting-started)
-- [Simple SBT project](https://github.com/NataliiaBurmei/QA-workshop/wiki/2-Simple-SBT-project)
-- [Dropdown and list](#dropdown-and-list)
+- [Getting started](#getting-started)
+- [Simple SBT project](#simple-sbt-project)
 - [Several tests using Selenium and Scalatest](#several-tests-using-selenium-and-scalatest)
+- [Selectors](#selectors)
 - [Functional BDD style tests](#functional-bdd-style-tests)
-- [Page Object pattern](#page-object-pattern)
-- [Git and GitHub](#git-and-github)
-- [TDD tests - a bonus](#tdd-tests---a-bonus)
+- [Git and Github (advanced level)](#git-and-github-advanced-level)
+- [Chrome and other browsers testing (advanced)](#chrome-and-other-browsers-testing-advanced)
+- [Page Object pattern (advanced)](#page-object-pattern-advanced)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [What is SBT?](#what-is-sbt)
+    - [Its main features are:](#its-main-features-are)
+- [Create SBT project](#create-sbt-project)
+- [Add scalatest dependancies into build.sbt file](#add-scalatest-dependancies-into-buildsbt-file)
+- [Basic SBT commands to help you](#basic-sbt-commands-to-help-you)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### What is SBT?
 sbt is an open source build tool for Scala and Java projects, similar to Java's Maven or Ant.
 

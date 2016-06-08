@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Hands on session tutorial](#hands-on-session-tutorial)
+  - [Use case telling](#use-case-telling)
+  - [Brainstorming](#brainstorming)
+  - [Use case board](#use-case-board)
+  - [Use case coding](#use-case-coding)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### Hands on session tutorial
 WIP
 
