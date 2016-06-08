@@ -1,16 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [Chrome and other browsers testing](#chrome-and-other-browsers-testing)
-    - [Chrome browser testing](#chrome-browser-testing)
-        - [Download ChromeDriver](#download-chromedriver)
-        - [Configure ChromeDriver locally in your project](#configure-chromedriver-locally-in-your-project)
-    - [Headless browser testing](#headless-browser-testing)
-      - [HtmlUnit headless browser](#htmlunit-headless-browser)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 Chrome and other browsers testing
 ======================
 
