@@ -98,9 +98,3 @@ class SofaSearchSpec extends FlatSpec with Matchers with WebBrowser {
     }
 }
 ```
-
-##### Test 3 - I can filter by Featured Ad only
-
-##### Test 4 - Verify I can see images and map on View Item Page
-
-##### Test 5 - Save search if user is not logged in 
