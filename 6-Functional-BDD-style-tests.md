@@ -1,12 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [Choice of FeatureSpec](#choice-of-featurespec)
-  - [Acceptance BDD style test example](#acceptance-bdd-style-test-example)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 Choice of FeatureSpec
 --------------------
 
