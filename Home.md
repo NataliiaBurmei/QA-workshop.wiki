@@ -36,10 +36,10 @@ Walk you through BDD style tests commonly used in IT industry
 
 Helps you to push your code remotely and make it accessible anywhere.
 
-### Page Object pattern
+### Chrome and other browsers testing (advanced)
+
+Shows how to engage ChromeDriver for testing
+
+### Page Object pattern (advanced)
 
 Show the main aspects of using page object pattern in automation frameworks
-
-### TDD tests - a bonus
-
-Provides a few TDD examples on a simple cases
