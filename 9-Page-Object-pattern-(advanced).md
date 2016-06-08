@@ -1,15 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [What is Page Object Pattern?](#what-is-page-object-pattern)
-    - [Step 1.](#step-1)
-    - [Step 2.](#step-2)
-    - [Step 3.](#step-3)
-    - [Step 4.](#step-4)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 ### What is Page Object Pattern?
 
 _Work In Progress_
