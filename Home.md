@@ -32,13 +32,13 @@ Shows how to work with dropdown and list locators
 
 Walk you through BDD style tests commonly used in IT industry
 
+### Git and Github (advanced level)
+
+Helps you to push your code remotely and make it accessible anywhere.
+
 ### Page Object pattern
 
 Show the main aspects of using page object pattern in automation frameworks
-
-### Git and GitHub
-
-Helps you to push your code remotely and make it accessible anywhere.
 
 ### TDD tests - a bonus
 
