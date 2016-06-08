@@ -3,7 +3,7 @@
 **Table of Contents**
 
 - [Getting started](https://github.com/NataliiaBurmei/QA-workshop/wiki/1-Getting-started)
-- [Simple SBT project](#simple-sbt-project)
+- [Simple SBT project](https://github.com/NataliiaBurmei/QA-workshop/wiki/2-Simple-SBT-project)
 - [Dropdown and list](#dropdown-and-list)
 - [Several tests using Selenium and Scalatest](#several-tests-using-selenium-and-scalatest)
 - [Functional BDD style tests](#functional-bdd-style-tests)
