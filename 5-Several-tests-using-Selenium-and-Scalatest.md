@@ -1,21 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [Selenium methods widely used in ScalaTest as well](#selenium-methods-widely-used-in-scalatest-as-well)
-- [Main principles of writing tests](#main-principles-of-writing-tests)
-  - [Selecting testing style - Specifications](#selecting-testing-style---specifications)
-  - [Working with Matchers](#working-with-matchers)
-  - [WebBrowser trait](#webbrowser-trait)
-- [Let's create a few simple test](#lets-create-a-few-simple-test)
-    - [Test 1 - verify page title is correct](#test-1---verify-page-title-is-correct)
-    - [Test 2 - Verify search query returns expected results - sofa adverts](#test-2---verify-search-query-returns-expected-results---sofa-adverts)
-    - [Test 3 - I can filter by Featured Ad only](#test-3---i-can-filter-by-featured-ad-only)
-    - [Test 4 - Verify I can see images and map on View Item Page](#test-4---verify-i-can-see-images-and-map-on-view-item-page)
-    - [Test 5 - Save search if user is not logged in](#test-5---save-search-if-user-is-not-logged-in)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 [ScalaTest](http://www.scalatest.org/) is well integrated with [Selenium](http://www.seleniumhq.org/) by providing a complete DSL.
 
 ### Selenium methods widely used in ScalaTest as well
