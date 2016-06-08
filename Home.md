@@ -2,14 +2,14 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
 
-- [Getting started](#getting-started)
-- [Simple SBT project](#simple-sbt-project)
-- [Several tests using Selenium and Scalatest](#several-tests-using-selenium-and-scalatest)
-- [Selectors](#selectors)
-- [Functional BDD style tests](#functional-bdd-style-tests)
-- [Git and Github (advanced level)](#git-and-github-advanced-level)
-- [Chrome and other browsers testing (advanced)](#chrome-and-other-browsers-testing-advanced)
-- [Page Object pattern (advanced)](#page-object-pattern-advanced)
+- [Getting started](https://github.com/NataliiaBurmei/QA-workshop/wiki/1-Getting-started)
+- [Simple SBT project](https://github.com/NataliiaBurmei/QA-workshop/wiki/2-Simple-SBT-project)
+- [Several tests using Selenium and Scalatest](https://github.com/NataliiaBurmei/QA-workshop/wiki/3-Test-case-design-and-automation-hands-on-session)
+- [Selectors](https://github.com/NataliiaBurmei/QA-workshop/wiki/4-Selectors)
+- [Functional BDD style tests](https://github.com/NataliiaBurmei/QA-workshop/wiki/6-Functional-BDD-style-tests)
+- [Git and Github (advanced level)](https://github.com/NataliiaBurmei/QA-workshop/wiki/7-Git-and-Github-(advanced-level))
+- [Chrome and other browsers testing (advanced)](https://github.com/NataliiaBurmei/QA-workshop/wiki/8-Chrome-and-other-browsers-testing-(advanced))
+- [Page Object pattern (advanced)](https://github.com/NataliiaBurmei/QA-workshop/wiki/9-Page-Object-pattern-(advanced))
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
