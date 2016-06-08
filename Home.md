@@ -20,13 +20,17 @@ Provides the guides of software installation for the current framework
 
 Explains how to create simple SBT project
 
-### Several tests using Selenium and Scalatest
+### Test case design and automation hands on session
 
-Demonstrate the simple examples of Scalatest
+Walkthrough how design thinking technique will be used on our workshop
 
 ### Selectors
 
 Shows how to work with dropdown and list locators
+
+### Several tests using Selenium and Scalatest
+
+Demonstrate the simple examples of ScalaTest
 
 ### Functional BDD style tests
 
