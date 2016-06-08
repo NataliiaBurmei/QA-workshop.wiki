@@ -1,11 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [How to push your code to remote repository](#how-to-push-your-code-to-remote-repository)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 ## How to push your code to remote repository
 
 Before you push your code to GitHub, please check if you have git installed on your machine. 
