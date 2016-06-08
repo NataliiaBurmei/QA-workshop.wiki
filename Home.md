@@ -20,13 +20,13 @@ Provides the guides of software installation for the current framework
 
 Explains how to create simple SBT project
 
-### Dropdown and list
-
-Shows how to work with dropdown and list locators
-
 ### Several tests using Selenium and Scalatest
 
 Demonstrate the simple examples of Scalatest
+
+### Selectors
+
+Shows how to work with dropdown and list locators
 
 ### Functional BDD style tests
 
